@@ -66,7 +66,7 @@ public class PalindromCheckerTest {
     		
     		fail( "Keine Exception für leeren Eingabe-String geworfen." );
     	}
-    	catch (PalindromCheckerException ex) {}
+    	catch ( PalindromCheckerException ex ) {}
     }
     
 }
