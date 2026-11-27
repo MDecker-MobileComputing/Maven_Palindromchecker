@@ -32,41 +32,41 @@ public class PalindromCheckerTest {
 
     @Test
     void palindromGeradzahligeLaenge() throws Exception {
-    	
-    	assertTrue( istPalindrom( "Otto"       ) );
-    	assertTrue( istPalindrom( "Ebbe"       ) );
-    	assertTrue( istPalindrom( "Renner"     ) );
-    	assertTrue( istPalindrom( "Lagerregal" ) );
+        
+        assertTrue( istPalindrom( "Otto"       ) );
+        assertTrue( istPalindrom( "Ebbe"       ) );
+        assertTrue( istPalindrom( "Renner"     ) );
+        assertTrue( istPalindrom( "Lagerregal" ) );
     }
 
 
     @Test
     void palindromUngeradezahligeLaenge() throws Exception {
-    	
-    	assertTrue( istPalindrom( "Aha"       ) );
-    	assertTrue( istPalindrom( "Madam"     ) );
-    	assertTrue( istPalindrom( "Deleveled" ) );
+        
+        assertTrue( istPalindrom( "Aha"       ) );
+        assertTrue( istPalindrom( "Madam"     ) );
+        assertTrue( istPalindrom( "Deleveled" ) );
     }
     
     
     @Test
     void keinPalindrom() throws Exception {
-    	
-    	assertFalse( istPalindrom( "abc"  ) );    	
-    	assertFalse( istPalindrom( "axya" ) );
+        
+        assertFalse( istPalindrom( "abc"  ) );      
+        assertFalse( istPalindrom( "axya" ) );
     }
     
     
     @Test
     void leererInput()  {
-    	
-    	try {
-    		
-    		istPalindrom( " " );
-    		
-    		fail( "Keine Exception für leeren Eingabe-String geworfen." );
-    	}
-    	catch ( PalindromCheckerException ex ) {}
+        
+        try {
+            
+            istPalindrom( " " );
+            
+            fail( "Keine Exception für leeren Eingabe-String geworfen." );
+        }
+        catch ( PalindromCheckerException ex ) {}
     }
     
 }
